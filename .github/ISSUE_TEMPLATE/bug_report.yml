@@ -1,0 +1,95 @@
+name: "🐛 Bug report"
+description: Something is broken, not counted, or incompatible.
+title: "[Bug] "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping fix the bonk machine. Please include the details below.
+
+  - type: input
+    id: mod-version
+    attributes:
+      label: Instant Menu Kills version
+      placeholder: "v1.0.4"
+    validations:
+      required: true
+
+  - type: input
+    id: gd-version
+    attributes:
+      label: Geometry Dash version
+      placeholder: "2.2081"
+    validations:
+      required: true
+
+  - type: input
+    id: geode-version
+    attributes:
+      label: Geode version
+      placeholder: "5.8.1"
+    validations:
+      required: true
+
+  - type: textarea
+    id: other-mods
+    attributes:
+      label: Other menu-related mods
+      description: Include exact names and versions. Write "None" when testing without them.
+      placeholder: |
+        - More Menu Icons v...
+        - ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Explain what you saw and what you expected instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Launch Geometry Dash
+        2. Stay on the main menu
+        3. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: stats
+    attributes:
+      label: Destroyed Players values
+      description: Include the value before and after reproducing the problem.
+      placeholder: "Before: 120 — After: 121"
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Geode log
+      description: Drag the newest Geode log file here. Do not paste thousands of lines directly.
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Quick checks
+      options:
+        - label: I removed older copies of the mod.
+          required: true
+        - label: I restarted Geometry Dash after installing the new package.
+          required: true
+        - label: I checked that the mod's Enabled setting is on.
+          required: true
+        - label: I searched existing issues first.
+          required: true
