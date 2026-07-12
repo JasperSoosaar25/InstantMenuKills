@@ -32,7 +32,7 @@ jobs:
           use-lto: true
 
       - name: Upload package
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: InstantMenuKills-Windows
           path: ${{ steps.build.outputs.build-output }}
